@@ -1,42 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="988" height="270" viewBox="0 0 988 270">
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="322" viewBox="0 0 988 322">
 <style>
 text{font-family:'Fira Code','JetBrains Mono',Consolas,monospace;font-size:15px}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes cyc{0%{opacity:0}3%{opacity:1}91%{opacity:1}96%,100%{opacity:0}}
-@keyframes a24_0{0%,3.53%{opacity:0}4.73%,100%{opacity:1}}
-@keyframes a24_1{0%,6.82%{opacity:0}8.02%,100%{opacity:1}}
-@keyframes a24_2{0%,10.12%{opacity:0}11.32%,100%{opacity:1}}
-@keyframes a24_3{0%,13.41%{opacity:0}14.61%,100%{opacity:1}}
-@keyframes a24_4{0%,16.71%{opacity:0}17.91%,100%{opacity:1}}
-@keyframes a24_5{0%,20.00%{opacity:0}21.20%,100%{opacity:1}}
-@keyframes a24_6{0%,23.29%{opacity:0}24.49%,100%{opacity:1}}
-@keyframes a24_7{0%,26.59%{opacity:0}27.79%,100%{opacity:1}}
-@keyframes a494_0{0%,3.53%{opacity:0}4.73%,100%{opacity:1}}
-@keyframes a494_1{0%,6.82%{opacity:0}8.02%,100%{opacity:1}}
-@keyframes a494_2{0%,10.12%{opacity:0}11.32%,100%{opacity:1}}
-@keyframes a494_3{0%,13.41%{opacity:0}14.61%,100%{opacity:1}}
-@keyframes a494_4{0%,16.71%{opacity:0}17.91%,100%{opacity:1}}
-@keyframes a494_5{0%,20.00%{opacity:0}21.20%,100%{opacity:1}}
-@keyframes a494_6{0%,23.29%{opacity:0}24.49%,100%{opacity:1}}
+@keyframes a24_0{0%,3.12%{opacity:0}4.33%,100%{opacity:1}}
+@keyframes a24_1{0%,7.50%{opacity:0}8.70%,100%{opacity:1}}
+@keyframes a24_2{0%,11.88%{opacity:0}13.07%,100%{opacity:1}}
+@keyframes a24_3{0%,16.25%{opacity:0}17.45%,100%{opacity:1}}
+@keyframes a24_4{0%,20.62%{opacity:0}21.82%,100%{opacity:1}}
+@keyframes a24_5{0%,25.00%{opacity:0}26.20%,100%{opacity:1}}
+@keyframes a24_6{0%,29.38%{opacity:0}30.57%,100%{opacity:1}}
+@keyframes a24_7{0%,33.75%{opacity:0}34.95%,100%{opacity:1}}
+@keyframes a24_8{0%,38.12%{opacity:0}39.33%,100%{opacity:1}}
+@keyframes a24_9{0%,42.50%{opacity:0}43.70%,100%{opacity:1}}
+@keyframes a494_0{0%,3.12%{opacity:0}4.33%,100%{opacity:1}}
+@keyframes a494_1{0%,7.50%{opacity:0}8.70%,100%{opacity:1}}
+@keyframes a494_2{0%,11.88%{opacity:0}13.07%,100%{opacity:1}}
+@keyframes a494_3{0%,16.25%{opacity:0}17.45%,100%{opacity:1}}
+@keyframes a494_4{0%,20.62%{opacity:0}21.82%,100%{opacity:1}}
+@keyframes a494_5{0%,25.00%{opacity:0}26.20%,100%{opacity:1}}
+@keyframes a494_6{0%,29.38%{opacity:0}30.57%,100%{opacity:1}}
+@keyframes a494_7{0%,33.75%{opacity:0}34.95%,100%{opacity:1}}
+@keyframes a494_8{0%,38.12%{opacity:0}39.33%,100%{opacity:1}}
+@keyframes a494_9{0%,42.50%{opacity:0}43.70%,100%{opacity:1}}
 </style>
-<rect width="988" height="270" rx="12" fill="#0D1117" stroke="#30363d"/>
-<g style="animation:cyc 8.5s linear infinite">
-<text x="24" y="50" fill="#FF4444" style="opacity:0;animation:a24_0 8.5s linear infinite">$ whoami</text>
-<text x="24" y="76" fill="#E6E6E6" style="opacity:0;animation:a24_1 8.5s linear infinite">никита · москва · мгту им. баумана</text>
-<text x="24" y="102" fill="#FF4444" style="opacity:0;animation:a24_2 8.5s linear infinite">$ cat about.txt</text>
-<text x="24" y="128" fill="#E6E6E6" style="opacity:0;animation:a24_3 8.5s linear infinite">делаю ботов, веб приложения,</text>
-<text x="24" y="154" fill="#E6E6E6" style="opacity:0;animation:a24_4 8.5s linear infinite">автоматизацию и десктопные приложения</text>
-<text x="24" y="180" fill="#FF4444" style="opacity:0;animation:a24_5 8.5s linear infinite">$ systemctl status projects</text>
-<text x="24" y="206" fill="#3FB950" style="opacity:0;animation:a24_6 8.5s linear infinite">> superpupervpn - active (running)</text>
-<text x="24" y="232" fill="#3FB950" style="opacity:0;animation:a24_7 8.5s linear infinite">> new_zafi_cli - active (running)</text>
-<rect x="24" y="242" width="9" height="18" fill="#FF4444" style="animation:blink 0.8s steps(1) infinite"/>
-<text x="494" y="50" fill="#FF4444" style="opacity:0;animation:a494_0 8.5s linear infinite">$ whoami</text>
-<text x="494" y="76" fill="#E6E6E6" style="opacity:0;animation:a494_1 8.5s linear infinite">nikita · moscow · bmstu</text>
-<text x="494" y="102" fill="#FF4444" style="opacity:0;animation:a494_2 8.5s linear infinite">$ cat stack.txt</text>
-<text x="494" y="128" fill="#E6E6E6" style="opacity:0;animation:a494_3 8.5s linear infinite">python · java · c++ · spring boot · postgresql · docker</text>
-<text x="494" y="154" fill="#FF4444" style="opacity:0;animation:a494_4 8.5s linear infinite">$ systemctl status projects</text>
-<text x="494" y="180" fill="#3FB950" style="opacity:0;animation:a494_5 8.5s linear infinite">> superpupervpn - active (running)</text>
-<text x="494" y="206" fill="#3FB950" style="opacity:0;animation:a494_6 8.5s linear infinite">> new_zafi_cli - active (running)</text>
-<rect x="494" y="216" width="9" height="18" fill="#FF4444" style="animation:blink 0.8s steps(1) infinite"/>
+<rect width="988" height="322" rx="12" fill="#0D1117" stroke="#30363d"/>
+<g style="animation:cyc 9.6s linear infinite">
+<text x="24" y="50" fill="#FF4444" style="opacity:0;animation:a24_0 9.6s linear infinite">$ whoami</text>
+<text x="24" y="76" fill="#E6E6E6" style="opacity:0;animation:a24_1 9.6s linear infinite">никита · москва · мгту им. баумана</text>
+<text x="24" y="102" fill="#FF4444" style="opacity:0;animation:a24_2 9.6s linear infinite">$ cat about.txt</text>
+<text x="24" y="128" fill="#E6E6E6" style="opacity:0;animation:a24_3 9.6s linear infinite">делаю ботов, веб приложения,</text>
+<text x="24" y="154" fill="#E6E6E6" style="opacity:0;animation:a24_4 9.6s linear infinite">автоматизацию и десктопные приложения</text>
+<text x="24" y="180" fill="#FF4444" style="opacity:0;animation:a24_5 9.6s linear infinite">$ cat stack.txt</text>
+<text x="24" y="206" fill="#E6E6E6" style="opacity:0;animation:a24_6 9.6s linear infinite">python · java · c++ · spring boot · postgresql · docker</text>
+<text x="24" y="232" fill="#FF4444" style="opacity:0;animation:a24_7 9.6s linear infinite">$ systemctl status projects</text>
+<text x="24" y="258" fill="#3FB950" style="opacity:0;animation:a24_8 9.6s linear infinite">> superpupervpn - active (running)</text>
+<text x="24" y="284" fill="#3FB950" style="opacity:0;animation:a24_9 9.6s linear infinite">> new_zafi_cli - active (running)</text>
+<rect x="24" y="294" width="9" height="18" fill="#FF4444" style="animation:blink 0.8s steps(1) infinite"/>
+<text x="494" y="50" fill="#FF4444" style="opacity:0;animation:a494_0 9.6s linear infinite">$ whoami</text>
+<text x="494" y="76" fill="#E6E6E6" style="opacity:0;animation:a494_1 9.6s linear infinite">nikita · moscow · bmstu</text>
+<text x="494" y="102" fill="#FF4444" style="opacity:0;animation:a494_2 9.6s linear infinite">$ cat about.txt</text>
+<text x="494" y="128" fill="#E6E6E6" style="opacity:0;animation:a494_3 9.6s linear infinite">i build bots, web apps,</text>
+<text x="494" y="154" fill="#E6E6E6" style="opacity:0;animation:a494_4 9.6s linear infinite">automation and desktop apps</text>
+<text x="494" y="180" fill="#FF4444" style="opacity:0;animation:a494_5 9.6s linear infinite">$ cat stack.txt</text>
+<text x="494" y="206" fill="#E6E6E6" style="opacity:0;animation:a494_6 9.6s linear infinite">python · java · c++ · spring boot · postgresql · docker</text>
+<text x="494" y="232" fill="#FF4444" style="opacity:0;animation:a494_7 9.6s linear infinite">$ systemctl status projects</text>
+<text x="494" y="258" fill="#3FB950" style="opacity:0;animation:a494_8 9.6s linear infinite">> superpupervpn - active (running)</text>
+<text x="494" y="284" fill="#3FB950" style="opacity:0;animation:a494_9 9.6s linear infinite">> new_zafi_cli - active (running)</text>
+<rect x="494" y="294" width="9" height="18" fill="#FF4444" style="animation:blink 0.8s steps(1) infinite"/>
 </g>
 </svg>
