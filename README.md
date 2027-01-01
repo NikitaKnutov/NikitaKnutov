@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NikitaKnutov/NikitaKnutov/main/assets/bio.svg" width="100%" alt="About me terminal"/>
+<img src="https://raw.githubusercontent.com/NikitaKnutov/NikitaKnutov/main/assets/bio.svg?v=3" width="100%" alt="About me terminal"/>
 
 </div>
 
