@@ -10,23 +10,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:FF2D2D&height=3" width="100%"/>
 
-## О себе
+## О себе / About me
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=400&color=E6E6E6&center=true&vCenter=true&multiline=true&width=760&height=250&lines=%24%20whoami%3B%D0%BD%D0%B8%D0%BA%D0%B8%D1%82%D0%B0%20%C2%B7%20%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%20%C2%B7%20%D0%BC%D0%B3%D1%82%D1%83%20%D0%B8%D0%BC.%20%D0%B1%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0%3B%24%20cat%20about.txt%3B%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%20%D0%B1%D0%BE%D1%82%D0%BE%D0%B2%2C%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B8%20%D0%B4%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%3B%D1%80%D1%83%D1%82%D0%B8%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BB%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D0%B0%D0%BC%D0%B0%20%D1%81%D0%B5%D0%B1%D1%8F%3B%24%20systemctl%20status%20projects%3B%3E%20superpupervpn%20-%20active%20%28running%29%3B%3E%20new_zafi_cli%20-%20active%20%28running%29" alt="About me terminal"/>
+<img src="https://raw.githubusercontent.com/NikitaKnutov/NikitaKnutov/main/assets/bio.svg" width="100%" alt="About me terminal"/>
 
 </div>
-
-<details>
-<summary><b>English version</b></summary>
-<br>
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=400&color=E6E6E6&center=true&vCenter=true&multiline=true&width=760&height=220&lines=%24%20whoami%3Bnikita%20%C2%B7%20moscow%20%C2%B7%20bmstu%3B%24%20cat%20stack.txt%3Bpython%20%C2%B7%20java%20%C2%B7%20c%2B%2B%20%C2%B7%20spring%20boot%20%C2%B7%20postgresql%20%C2%B7%20docker%3B%24%20systemctl%20status%20projects%3B%3E%20superpupervpn%20-%20active%20%28running%29%3B%3E%20new_zafi_cli%20-%20active%20%28running%29" alt="About me terminal EN"/>
-
-</div>
-</details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2D2D,100:8B0000&height=3" width="100%"/>
 
