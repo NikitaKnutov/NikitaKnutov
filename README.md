@@ -12,24 +12,25 @@
 
 ## О себе
 
-```yaml
-имя: Никита
-город: Москва
-учеба: МГТУ им. Н. Э. Баумана
-основное: [ Python, Java, C++ ]
-делаю: ботов, автоматизацию, десктопные приложения
-инфраструктура: свои серверы, systemd, Docker, CI/CD
-подход: рутина должна делать сама себя
+```console
+$ whoami
+никита · москва · мгту им. баумана
+$ cat about.txt
+делаю ботов, автоматизацию и десктопные приложения
+рутина должна делать сама себя
+$ systemctl status projects
+● superpupervpn - active (running)
+● new_zafi_cli - active (running)
 ```
 
-```yaml
-name: Nikita
-location: Moscow, Russia
-education: BMSTU (Bauman Moscow State Technical University)
-focus: [ Python, Java, C++ ]
-building: bots, automation, desktop apps
-infrastructure: own servers, systemd, Docker, CI/CD
-philosophy: routine should do itself
+```console
+$ whoami
+nikita · moscow · bmstu
+$ cat stack.txt
+python · java · c++ · spring boot · postgresql · docker
+$ systemctl status projects
+● superpupervpn - active (running)
+● new_zafi_cli - active (running)
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2D2D,100:8B0000&height=3" width="100%"/>
