@@ -8,25 +8,31 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:FF2D2D&height=3" width="100%"/>
 
 ## О себе
 
-- 🎓 Учусь в МГТУ им. Баумана и параллельно пишу код под реальные задачи
-- 🤖 Боты и автоматизация: люблю, когда рутина делает сама себя
-- 🔐 Собрал собственный VPN-клиент с нуля: C++, Qt6 и Xray внутри
-- ☕ Пишу на Java и Spring Boot: back-office для брокера, где каждая операция под аудитом
-- 🛠️ Свои серверы и свои деплои: от кода до systemd и Docker
+```yaml
+имя: Никита
+город: Москва
+учеба: МГТУ им. Н. Э. Баумана
+основное: [ Python, Java, C++ ]
+делаю: ботов, автоматизацию, десктопные приложения
+инфраструктура: свои серверы, systemd, Docker, CI/CD
+подход: рутина должна делать сама себя
+```
 
-## About me
+```yaml
+name: Nikita
+location: Moscow, Russia
+education: BMSTU (Bauman Moscow State Technical University)
+focus: [ Python, Java, C++ ]
+building: bots, automation, desktop apps
+infrastructure: own servers, systemd, Docker, CI/CD
+philosophy: routine should do itself
+```
 
-- 🎓 BMSTU student in Moscow, writing code for real-world tasks
-- 🤖 Bots and automation: routine should do itself
-- 🔐 Built my own VPN client from scratch: C++, Qt6 and Xray inside
-- ☕ Java + Spring Boot: a brokerage back-office with a full audit trail
-- 🛠️ My own servers and deploys: from code to systemd and Docker
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2D2D,100:8B0000&height=3" width="100%"/>
 
 ## Стек / Stack
 
@@ -45,7 +51,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:FF2D2D&height=3" width="100%"/>
 
 ## Проекты / Projects
 
@@ -54,7 +60,7 @@
 | [superpupervpn](https://github.com/NikitaKnutov/superpupervpn) | Десктопный VPN-клиент в одну кнопку для своих серверов VLESS + REALITY. Windows и Linux, open source, без телеметрии | C++, Qt6, Xray |
 | [new_zafi_cli](https://github.com/NikitaKnutov/new_zafi_cli) | Back-office для брокера: ввод и вывод средств, конвертация валют, комиссии и аудит каждой операции. 132 теста, CI/CD на GitHub Actions | Java 25, Spring Boot, PostgreSQL |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2D2D,100:8B0000&height=3" width="100%"/>
 
 ## Статистика / Stats
 
@@ -64,10 +70,13 @@
 <img height="165" src="https://streak-stats.demolab.com?user=NikitaKnutov&theme=dark&background=0D1117&ring=FF4444&fire=FF4444&currStreakNum=FF4444&sideNums=FF4444&currStreakLabel=E6E6E6&sideLabels=E6E6E6&dates=E6E6E6&hide_border=true&locale=ru" alt="GitHub streak"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikitaKnutov&layout=compact&title_color=FF4444&text_color=E6E6E6&bg_color=0D1117&hide_border=true&langs_count=8&locale=ru" alt="Top languages"/>
+<img height="165" src="https://github-profile-trophy.vercel.app/?username=NikitaKnutov&theme=radical&no-frame=true&no-bg=true&row=1&column=4&margin-w=10" alt="Trophies"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NikitaKnutov&theme=redical&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:FF2D2D&height=3" width="100%"/>
 
 ## Змейка коммитов / Contribution snake
 
